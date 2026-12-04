@@ -1,0 +1,8 @@
+# Quilt Description File
+#
+name: "name"
+source: file
+thumb: file
+id: Q-year-num
+format: "height: 600px"
+describe: "description"

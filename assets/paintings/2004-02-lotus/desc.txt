@@ -1,0 +1,14 @@
+# Painting Description File
+#
+name: "Lotus"
+source: 04-09-lotus1.jpg
+thumb: 04-09-lotus1-thumb.jpg
+id: P2004-02
+format: "width: 700px"
+describe: "Lotus blossom - a symbol of piece.  Acrylic on paper.
+           Sold for donation at Create For Change, Sept. 11, 2004"
+
+
+
+
+

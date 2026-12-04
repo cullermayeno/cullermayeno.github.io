@@ -1,0 +1,5 @@
+name: "Patterned Abstract 2"
+source: 2009-1-PatternedAbstract2.jpg
+id: 2009-1
+format: "height: 500px"
+describe: "Acrylic on Canvas"

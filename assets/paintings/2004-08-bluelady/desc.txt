@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "Blue Lady"
+source: 2004-08-bluelady.jpg
+thumb: file
+id: 2004-08
+format: "height: 700px"
+describe: "Size: 24 inches x 30 inches.<p> Materials: Acrylic on canvas"

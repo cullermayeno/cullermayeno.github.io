@@ -1,0 +1,71 @@
+/* Taupe Portfolio — generated from tokens.json */
+:root, [data-theme="light"] {
+  --canvas: #f4f0eb; /* Page background — the gallery wall. Most of every page is this colour. */
+  --surface: #e7e0d6; /* Mats behind artwork thumbnails, cards, the about/contact panels. Never behind long body text larger than a panel. */
+  --hairline: #d3c9bd; /* 1px rules, image frames, input borders, dividers between portfolio rows. Decorative only — never carries meaning alone. */
+  --taupe: #a39382; /* The identity taupe: large decorative fields, hover fills under ink text, selected filter chips. Not a text colour (2.6:1 on canvas). */
+  --muted: #6a5f55; /* Secondary text on canvas or surface: captions, medium/dimensions, dates, metadata (5.5:1 on canvas, 4.7:1 on surface). */
+  --ink: #2e2924; /* Primary text and headings on canvas, surface and taupe (12.7:1 on canvas). */
+  --umber: #4a4038; /* Dark taupe for the footer, full-bleed feature bands and image-viewer chrome; text on it is canvas (8.9:1). */
+  --clay: #8a4d35; /* The one warm accent: links, primary button fill (canvas text on it), the active nav item, focus ring. Use sparingly so the artwork stays the colour on the page. */
+}
+:root {
+  --space-2: 8px; /* Caption to image, label to field, icon gaps. */
+  --space-4: 16px; /* Gutter between thumbnails in the grid; padding inside chips and inputs. */
+  --space-8: 32px; /* Card padding, gap between a work and its description, mobile page margin. */
+  --space-16: 64px; /* Between page sections and desktop page margin — generous wall space around the work. */
+  --radius-none: 0; /* Artwork images and their frames — never round an artwork. */
+  --radius-sm: 2px; /* Buttons, inputs, cards, panels. */
+  --radius-full: 9999px; /* Filter chips and avatar only. */
+  --font-display: "Cormorant Garamond", "Cormorant", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --text-display: 500 72px/76px var(--font-display); /* Artist name on the home hero, series titles on landing pages. One per page. */
+  --text-heading-1: 500 44px/52px var(--font-display); /* Page titles. */
+  --text-heading-2: italic 500 28px/36px var(--font-display); /* Artwork titles on detail pages, section headings. Italic, as titles of works are set. */
+  --text-body: 400 17px/28px var(--font-sans); /* Statements, bios, artwork descriptions. Keep lines under ~70 characters. */
+  --text-caption: 400 14px/20px var(--font-sans); /* Medium, dimensions and year under artwork, in muted. */
+  --text-label: 500 12px/16px var(--font-sans); /* Navigation, filter chips, button text, eyebrows. Uppercase. */
+}
+.display {
+  font-family: var(--font-display);
+  font-size: 72px;
+  line-height: 76px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.heading-1 {
+  font-family: var(--font-display);
+  font-size: 44px;
+  line-height: 52px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.heading-2 {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 500;
+  letter-spacing: 0;
+  font-style: italic;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.caption {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}

@@ -1,0 +1,5 @@
+name: "Pacific Coast"
+source: 2007-13-PacificCoast.jpg
+id: 2007-13
+format: "height: 500px"
+describe: "Acrylic on canvas."

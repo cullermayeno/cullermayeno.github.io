@@ -1,0 +1,7 @@
+name: "Livingroom"
+source: 2006-08-Livingroom.jpg
+id: 2006-08
+format: "height: 500px"
+describe: "Acrylic on canvas.
+<p>
+ "

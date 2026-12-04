@@ -1,0 +1,7 @@
+name: "Oil Spill 2"
+source: 2006-06-OilSpill2.jpg
+id: 2006-06
+format: "height: 500px"
+describe: "Acrylic on canvas.
+<p>
+ "

@@ -1,0 +1,8 @@
+# Quilt Description File
+#
+name: "House Quilt"
+source: 2002-01-randy.jpg
+thumb: file
+id: Q-2002-01
+format: "height: 600px"
+describe: "This house quilt design was from a class taught by Angela Woolman. It is a lap sized quilt made of 100% cotton fabric."

@@ -1,0 +1,6 @@
+name: "Contemplation"
+source: 2008-6-Contemplation.jpg
+id: 2008-6
+format: "height: 500px"
+describe: "Acrylic on Canvas
+    "

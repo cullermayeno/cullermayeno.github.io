@@ -1,0 +1,13 @@
+[2026-12-03 16:28:56] cd "/Users/jeremyculler/dev/github/cullermayeno.github.io/design/Taupe Portfolio/components" && wc -l bundle.js && echo "---" && cat bundle.js - Read component bundle.js
+[2026-12-03 16:30:28] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+echo "===remote===" && git remote -v
+echo "===CNAME?===" && (cat CNAME 2>/dev/null || echo "no CNAME (deploys at cullermayeno.github.io root)")
+echo "===existing workflows===" && ls -la .github/workflows 2>/dev/null || echo "none"
+echo "===image inventory==="
+for t in paintings quilts; do
+  n=$(ls -d assets/$t/*/ 2>/dev/null | wc -l | tr -d ' ')
+  echo "$t: $n folders"
+done
+echo "==='other' folder===" && ls assets/other 2>/dev/null | head
+echo "===total source image size (paintings+quilts, excluding thumbs/DSCN)==="
+find assets/paintings assets/quilts -type f -iname '*.jpg' ! -iname '*thumb*' ! -iname 'DSCN*' ! -iname 'Thumbs.db' -exec du -ch {} + 2>/dev/null | tail -1 - Verify deploy target and image inventory

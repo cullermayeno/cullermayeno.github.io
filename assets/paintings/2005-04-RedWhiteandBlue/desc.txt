@@ -1,0 +1,5 @@
+name: "Red White and Blue"
+source: 2005-04-RedWhiteandBlue.jpg
+id: 2005-04
+format: "height: 500px"
+describe: "Acrylic on canvas. <p>Third in a series of three Japanese internment camp paintings."

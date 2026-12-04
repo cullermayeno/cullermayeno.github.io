@@ -1,0 +1,6 @@
+name: "Lemons"
+source: 2008-3-Lemons.jpg
+id: 2008-3
+format: "height: 500px"
+describe: "Acrylic on Canvas
+    "

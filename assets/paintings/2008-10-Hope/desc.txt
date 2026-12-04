@@ -1,0 +1,6 @@
+name: "Hope"
+source: 2008-10-Hope.jpg
+id: 2008-10
+format: "height: 500px"
+describe: "Acrylic on canvas.
+    "

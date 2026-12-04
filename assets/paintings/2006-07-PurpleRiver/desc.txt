@@ -1,0 +1,7 @@
+name: "Purple River"
+source: 2006-07-PurpleRiver.jpg
+id: 2006-07
+format: "height: 500px"
+describe: "Acrylic on canvas.
+<p>
+ "

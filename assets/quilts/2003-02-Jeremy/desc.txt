@@ -1,0 +1,5 @@
+name: "Jeremy"
+source: 2003-02-Jeremy.jpg
+id: 2003-02
+format: "height: 500px"
+describe: "Modeled after Randy\'s quilt with Jeremy\'s color selection."

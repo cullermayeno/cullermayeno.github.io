@@ -1,0 +1,7 @@
+name: "Creek"
+source: 2006-09-Creek.jpg
+id: 2006-09
+format: "height: 500px"
+describe: "Acrylic on canvas.
+<p>
+ "

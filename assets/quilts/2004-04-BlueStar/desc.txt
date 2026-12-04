@@ -1,0 +1,5 @@
+name: "Blue Star"
+source: 2004-04-BlueStar.jpg
+id: 2004-04
+format: "height: 500px"
+describe: "Scrap quilt"

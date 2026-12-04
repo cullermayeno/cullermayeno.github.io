@@ -1,0 +1,1 @@
+[2026-12-03 16:28:52] cd "/Users/jeremyculler/dev/github/cullermayeno.github.io/design/Taupe Portfolio/components" && echo "===bundle.css===" && cat bundle.css && echo "" && echo "===Cover preview===" && cat Cover/preview.html && echo "===index.d.ts===" && cat index.d.ts - Read bundle.css, cover, typings

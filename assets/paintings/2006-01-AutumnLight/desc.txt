@@ -1,0 +1,5 @@
+name: "Autumn Light"
+source: 2006-01-AutumnLight.jpg
+id: 2006-01
+format: "height: 500px"
+describe: "Acrylic on canvas"

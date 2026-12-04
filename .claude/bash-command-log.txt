@@ -1,0 +1,132 @@
+[2026-12-03 16:22:42] ls -la && echo "---ASSETS---" && ls -la assets/ 2>/dev/null && echo "---GIT---" && git log --oneline -10 - Explore repo and assets folder
+[2026-12-03 16:22:46] cd assets && echo "===items.php===" && cat items.php && echo "===item.php===" && cat item.php && echo "===saraLib.inc===" && cat saraLib.inc - Read PHP item rendering logic
+[2026-12-03 16:32:13] node scripts/build-data.mjs - Run data migration script
+[2026-12-03 16:32:20] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+echo "=== first 2 paintings ===" && node -e "const d=require('./src/data/paintings.json'); console.log(JSON.stringify(d.slice(0,2),null,2)); console.log('--- total:',d.length)"
+echo "=== sample with dimensions ===" && node -e "const d=require('./src/data/paintings.json'); const w=d.find(x=>x.dimensions); console.log(JSON.stringify(w,null,2))"
+echo "=== images copied ===" && ls public/art/paintings | head -3 && echo "paintings imgs:" && ls public/art/paintings | wc -l && echo "quilts imgs:" && ls public/art/quilts | wc -l
+echo "=== any empty titles? ===" && node -e "const p=require('./src/data/paintings.json'),q=require('./src/data/quilts.json'); console.log('empty painting titles',p.filter(x=>!x.title).length); console.log('empty years',[...p,...q].filter(x=>!x.year).length)" - Validate migrated JSON data quality
+[2026-12-03 16:32:43] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+echo "===root index.html===" && cat index.html
+echo "===_config.yml===" && cat _config.yml 2>/dev/null
+echo "===doc/ docs/===" && ls doc docs 2>/dev/null
+echo "===README===" && cat README.md - Inspect legacy root files
+[2026-12-03 16:32:52] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+mkdir -p legacy
+git mv index.html legacy/index.html 2>/dev/null || mv index.html legacy/index.html
+git mv index.php legacy/index.php 2>/dev/null || mv index.php legacy/index.php
+git mv saraLib.inc legacy/saraLib.inc 2>/dev/null || mv saraLib.inc legacy/saraLib.inc
+# _config.yml empty + Jekyll not used with Actions deploy; move aside
+mv _config.yml legacy/_config.yml 2>/dev/null || true
+mv doc legacy/doc 2>/dev/null || true
+mv docs legacy/docs 2>/dev/null || true
+echo "root now:" && ls - Move legacy root files into legacy/
+[2026-12-03 16:33:03] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+mkdir -p src/styles src/components src/pages src/test
+cp "design/Taupe Portfolio/tokens.css" src/styles/tokens.css
+cp "design/Taupe Portfolio/components/bundle.css" src/styles/components.css
+echo "copied:" && ls src/styles - Copy design tokens and component CSS
+[2026-12-03 16:35:42] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+cp assets/sara.jpg public/sara-mayeno.jpg 2>/dev/null && echo "portrait copied: $(ls -la public/sara-mayeno.jpg | awk '{print $5}') bytes"
+file public/sara-mayeno.jpg - Copy artist portrait to public
+[2026-12-03 16:35:48] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+for f in sara.jpg sara2.JPG sara3.jpg sara4.jpg; do printf "%s: " "$f"; file "assets/$f" | grep -oE '[0-9]+x[0-9]+'; done - Check dimensions of artist photos
+[2026-12-03 16:35:54] rm -f public/sara-mayeno.jpg && echo removed - Remove unsuitable portrait
+[2026-12-03 16:36:45] npm install 2>&1 | tail -15 - Install npm dependencies
+[2026-12-03 16:37:57] npx vitest run 2>&1 | tail -40 - Run vitest suite
+[2026-12-03 16:38:19] npx vitest run 2>&1 | tail -12 - Rerun vitest suite
+[2026-12-03 16:38:28] npx vitest run src/test/app.test.jsx 2>&1 | grep -A6 "Contact content\|getByRole('main')\|Unable to find\|multiple elements" | head -30 - Inspect the main role failure
+[2026-12-03 16:38:46] npx vitest run 2>&1 | tail -8 - Rerun full test suite
+[2026-12-03 16:38:54] npm run build 2>&1 | tail -20 - Run production Vite build
+[2026-12-03 16:39:05] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+echo "dist/art paintings:" && ls dist/art/paintings 2>/dev/null | wc -l
+echo "dist/art quilts:" && ls dist/art/quilts 2>/dev/null | wc -l
+echo "dist root:" && ls dist
+# Add .nojekyll to public so it's always copied into dist
+touch public/.nojekyll && echo ".nojekyll added to public/" - Verify dist images and add nojekyll
+[2026-12-03 16:39:29] npm run build 2>&1 | tail -4 && echo "---404?---" && ls dist/404.html && echo "---nojekyll?---" && ls -a dist | grep nojekyll - Rebuild and verify 404 + nojekyll
+[2026-12-03 16:39:35] nohup npx vite preview --port 4173 --strictPort > /tmp/vite-preview.log 2>&1 &
+sleep 2 && cat /tmp/vite-preview.log - Start Vite preview server in background
+[2026-12-03 16:41:19] npm run build 2>&1 | tail -6 - Rebuild with favicon
+[2026-12-03 16:41:37] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+echo "=== untracked + modified (excluding data/images/node_modules) ===" 
+git status --porcelain | grep -vE 'public/art/|assets/|node_modules|src/data/(paintings|quilts).json|legacy/' | head -40
+echo "=== authored source files to review ==="
+ls src src/components src/pages src/styles src/test scripts 2>/dev/null - Scope the diff for review
+[2026-12-03 16:41:56] find /Users/jeremyculler/dev/github/cullermayeno.github.io/src/pages -name "*.jsx" -type f - No description
+[2026-12-03 16:41:59] find /Users/jeremyculler/dev/github/cullermayeno.github.io/src/styles -type f -name "*.css" - No description
+[2026-12-03 16:44:32] npx vitest run 2>&1 | tail -12 - Rerun tests after simplify
+[2026-12-03 16:44:39] npm run build 2>&1 | tail -6 - Final production build
+[2026-12-03 16:45:04] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+rm -f home.png detail.png quilts-mobile.png quilt-detail.png
+rm -rf .playwright-mcp
+# add these to gitignore so future runs don't dirty the tree
+grep -q '.playwright-mcp' .gitignore || printf '.playwright-mcp
+*.png
+' >> .gitignore
+pkill -f 'vite preview' 2>/dev/null; echo "cleaned up; preview stopped"
+echo "=== final tree (authored, excl data/images/legacy) ==="
+git status --porcelain | grep -vE 'public/art/|src/data/|assets/|legacy/|node_modules'  - Clean up artifacts and stop preview
+[2026-12-03 16:45:59] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+pkill -f 'vite' 2>/dev/null; sleep 1
+nohup npx vite --host --port 5173 --strictPort > /tmp/vite-dev.log 2>&1 &
+sleep 3 && cat /tmp/vite-dev.log - Start Vite dev server in background
+[2026-12-03 16:50:44] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+grep -n 'hero__name\|hero__eyebrow\|@media\|hero__tag\|hero__actions\|\.hero ' src/styles/app.css - Locate hero and media query lines
+[2026-12-03 16:52:26] npx vitest run 2>&1 | tail -8 - Run tests after edits
+[2026-12-03 16:52:31] df -h / /tmp 2>/dev/null | cat; echo "---"; du -sh /private/tmp/claude-502 2>/dev/null | cat - Check disk usage
+[2026-12-03 16:52:43] pkill -f vite; rm -f /tmp/vite-dev.log /tmp/vite-preview.log; rm -rf ~/Library/Caches/ms-playwright 2>/dev/null; df -h / | cat - Kill vite, clear logs, check disk
+[2026-12-03 16:53:12] rm -rf /Users/jeremyculler/dev/github/cullermayeno.github.io/dist /Users/jeremyculler/dev/github/cullermayeno.github.io/node_modules/.vite /Users/jeremyculler/dev/github/cullermayeno.github.io/node_modules/.cache; sync; df -h / | cat - Remove dist and vite caches, check disk
+[2026-12-03 16:54:49] df -h / | cat - Check disk space after trash empty
+[2026-12-03 16:55:02] echo "=== real volumes ==="; df -h | grep -E 'disk3|Filesystem' | cat
+echo "=== local Time Machine snapshots (common culprit) ==="; tmutil listlocalsnapshots / 2>/dev/null | cat
+echo "=== biggest caches ==="; du -sh ~/Library/Caches/* 2>/dev/null | sort -h | tail -8 - Find biggest reclaimable space
+[2026-12-03 16:56:24] echo "=== all volumes ==="; df -h | grep -E 'Filesystem|disk3|disk1' | cat
+echo
+echo "=== local Time Machine snapshots (often the hidden culprit) ==="; tmutil listlocalsnapshots / 2>/dev/null | cat
+echo "(count:)"; tmutil listlocalsnapshots / 2>/dev/null | grep -c com.apple - List volumes and TM snapshots
+[2026-12-03 16:56:34] cd ~ && echo "Scanning top-level of $HOME (may take ~30s)…" && du -sh */ 2>/dev/null | sort -h | tail -15 - Top-level home directory sizes
+[2026-12-03 16:58:34] echo "=== ~/Library (120G) ==="; du -sh ~/Library/*/ 2>/dev/null | sort -h | tail -10
+echo
+echo "=== ~/Library/Developer (Xcode is often huge & safe to clear) ==="; du -sh ~/Library/Developer/* 2>/dev/null | sort -h | tail -6
+echo
+echo "=== Docker ==="; du -sh ~/Library/Containers/com.docker.docker 2>/dev/null | cat - Drill into Library subdirectories
+[2026-12-03 16:59:27] echo "=== ~/Library/Caches (31G) — top items ==="; du -sh ~/Library/Caches/* 2>/dev/null | sort -h | tail -10
+echo
+echo "=== ~/Library/Application Support (41G) — top items ==="; du -sh ~/Library/Application\ Support/* 2>/dev/null | sort -h | tail -10 - Drill into Caches and Application Support
+[2026-12-03 17:01:32] df -h / | tail -1 | cat; echo "node_modules present:"; [ -d node_modules ] && echo yes || echo no - Check free space and node_modules
+[2026-12-03 17:01:45] npx vitest run 2>&1 | tail -10 - Run full test suite
+[2026-12-03 17:01:52] npx vitest run src/test/app.test.jsx 2>&1 | grep -A10 "renders the home hero\|Unable to find\|multiple elements\|Found multiple" | head -30 - Inspect the home hero test failure
+[2026-12-03 17:02:04] npx vitest run 2>&1 | tail -6 - Rerun full test suite
+[2026-12-03 17:02:11] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+pkill -f vite 2>/dev/null; sleep 1
+nohup npx vite --host --port 5173 --strictPort > /tmp/vite-dev.log 2>&1 &
+sleep 3 && head -5 /tmp/vite-dev.log - Restart Vite dev server
+[2026-12-03 17:02:51] rm -f home-new.png && rm -rf .playwright-mcp && echo done - Remove screenshot artifacts
+[2026-12-03 17:04:39] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+echo "=== all .php / .inc / old tooling ==="
+find . -path ./node_modules -prune -o \( -name '*.php' -o -name '*.inc' \) -print | sort
+echo "=== legacy/ contents ==="
+find legacy -type f | sort
+echo "=== thumb.py ==="
+ls assets/thumb.py 2>/dev/null - Locate all PHP and legacy files
+[2026-12-03 17:04:46] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+rm -rf legacy
+find assets -name '*.php' -delete
+rm -f assets/saraLib.inc assets/thumb.py
+echo "=== remaining php/inc (should be none) ==="
+find . -path ./node_modules -prune -o \( -name '*.php' -o -name '*.inc' \) -print
+echo "=== assets/ top level now ==="
+ls assets
+echo "=== legacy exists? ==="
+ls -d legacy 2>/dev/null || echo "removed" - Remove legacy folder and PHP tooling
+[2026-12-03 17:06:04] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+mkdir -p public/art/other
+printf '# Place "Other" category images here (works on paper, non-quilt textiles, etc.)
+' > public/art/other/.gitkeep
+ls -la public/art/other - Create public/art/other with gitkeep
+[2026-12-03 17:07:05] npx vitest run 2>&1 | tail -8 - Run tests after adding Other category
+[2026-12-03 17:07:23] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+npm run build 2>&1 | tail -5
+rm -f other.png && rm -rf .playwright-mcp
+echo "=== cleanup done ===" - Final build and cleanup

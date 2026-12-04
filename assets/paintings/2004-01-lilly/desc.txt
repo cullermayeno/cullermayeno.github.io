@@ -1,0 +1,8 @@
+name: "Easter Lily"
+source: 04-09-easterLily.jpg
+thumb: 04-09-easterLily-thumb.jpg
+id: P2004-01
+format: "height: 700px"
+describe: "Easter Lily.  Acrylic on paper. <p>
+         Sold for donation at Create For Change, Sept. 11, 2004"
+

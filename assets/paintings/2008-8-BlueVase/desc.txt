@@ -1,0 +1,6 @@
+name: "Blue Vase"
+source: 2008-8-BlueVase.jpg
+id: 2008-8
+format: "height: 500px"
+describe: "Acrylic on canvas.
+    "

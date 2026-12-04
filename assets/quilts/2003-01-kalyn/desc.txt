@@ -1,0 +1,8 @@
+# Quilt Description File
+#
+name: "Purple Baby Blocks"
+source: 2003-01-kalyn.jpg
+thumb: file
+id: Q-2003-01
+format: "height: 600px"
+describe: "This traditional baby block design has many subtle purples on each face."

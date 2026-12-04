@@ -1,0 +1,7 @@
+name: "Nude Right"
+source: 2007-11a-NudeRight.jpg
+id: 2007-11a
+format: "height: 500px"
+describe: "Acrylic on canvas.
+<p>
+ "

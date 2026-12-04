@@ -1,0 +1,7 @@
+# Painting Description File
+#
+name: "Trolley"
+source: 2002-01-trolley.jpg
+id: 2002-01
+format: "height: 600px"
+describe: "Acrylic on Canvas"

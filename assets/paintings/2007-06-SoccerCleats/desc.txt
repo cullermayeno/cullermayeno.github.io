@@ -1,0 +1,5 @@
+name: "Soccer Cleats"
+source: 2007-06-SoccerCleats.jpg
+id: 2007-06
+format: "height: 500px"
+describe: "Acrylic on canvas.<p>Second in series of three pairs of shoes."

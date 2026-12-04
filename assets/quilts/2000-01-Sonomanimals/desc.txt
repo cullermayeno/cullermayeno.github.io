@@ -1,0 +1,5 @@
+name: "Sonomanimals"
+source: 2000-01-Sonomanimals.jpg
+id: 2000-01
+format: "height: 500px"
+describe: "Quilted fabric paintings of animals native to the Sonoma coast."

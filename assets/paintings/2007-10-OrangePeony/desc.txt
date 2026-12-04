@@ -1,0 +1,5 @@
+name: "Orange Peony"
+source: 2007-10-OrangePeony.jpg
+id: 2007-10
+format: "height: 500px"
+describe: "Acrylic on canvas.<p>Fourth in series of four peonies."

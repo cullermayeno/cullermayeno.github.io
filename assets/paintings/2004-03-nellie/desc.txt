@@ -1,0 +1,14 @@
+# Painting Description File
+#
+name: "Nelly Blue"
+source: 2004-03-nellie.jpg
+thumb: 04-09-nelly-thumb.jpg
+id: P2004-03
+format: "height: 700px"
+describe: "Acrylic on paper"
+
+
+
+
+
+

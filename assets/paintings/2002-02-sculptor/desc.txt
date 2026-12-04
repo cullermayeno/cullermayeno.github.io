@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "sculptor"
+source: 2002-02-sculptor.jpg
+thumb: file
+id: 2002-02
+format: "height: 700px"
+describe: "Acrylic on canvas"

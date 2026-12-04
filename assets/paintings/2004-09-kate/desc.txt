@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "Kate"
+source: 2004-09-kate.jpg
+thumb: file
+id: 2004-09
+format: "height: 700px"
+describe: "Acylic on canvas"

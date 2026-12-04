@@ -1,0 +1,5 @@
+name: "Mums in Vase"
+source: 2006-02-MumsinVase.jpg
+id: 2006-02
+format: "height: 500px"
+describe: "Acrylic on canvas"

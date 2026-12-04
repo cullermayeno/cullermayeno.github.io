@@ -1,0 +1,7 @@
+name: "Mixed Iris"
+source: 2006-05-MixedIris.jpg
+id: 2006-05
+format: "height: 500px"
+describe: "Acrylic on canvas.
+<p>
+ "

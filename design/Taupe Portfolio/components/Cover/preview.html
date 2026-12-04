@@ -1,0 +1,36 @@
+<!-- @dsCard height=288 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<div class="cover">
+  <!--
+    blocks: umber slab 160×256 (space-16×2.5 → bleeds top), taupe 224×128, surface 96×64, clay 48×48 — all radius-none
+    arrangement: a hung gallery wall — one tall slab with satellites, offset like frames on a wall, slab bleeding off the top
+    pattern: editorial serif + "borders, not shadows" → three hairline rules in muted crossing the blocks, like a hanging line and shelf
+    steps/radii: space-4 (16), space-8 (32), space-16 (64) for positions and gaps; radius-none throughout
+  -->
+  <svg class="art" viewBox="0 0 960 288" width="960" height="288" aria-hidden="true">
+    <rect class="umber sq" x="544" y="0" width="160" height="240"/>
+    <rect class="taupe sq" x="736" y="48" width="224" height="128"/>
+    <rect class="surface sq" x="736" y="192" width="96" height="64"/>
+    <rect class="clay sq" x="864" y="208" width="48" height="48"/>
+    <line class="rule" x1="480" y1="32" x2="960" y2="32"/>
+    <line class="rule" x1="480" y1="192" x2="720" y2="192"/>
+    <line class="rule" x1="480" y1="272" x2="960" y2="272"/>
+  </svg>
+  <div class="text">
+    <h1 class="name">Taupe<br>Portfolio</h1>
+    <p class="tag">A quiet gallery wall for an artist's work.</p>
+  </div>
+</div>
+<style>
+  html, body { margin: 0; }
+  .cover { position: relative; width: 960px; height: 288px; background: var(--canvas); overflow: hidden; }
+  .art { position: absolute; inset: 0; }
+  .umber { fill: var(--umber); } .taupe { fill: var(--taupe); }
+  .surface { fill: var(--surface); } .clay { fill: var(--clay); }
+  .sq { rx: var(--radius-none); }
+  .rule { stroke: var(--muted); stroke-width: 1; }
+  .text { position: absolute; left: var(--space-8); bottom: var(--space-8); max-width: 440px; }
+  .name { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: 84px; line-height: .95; color: var(--ink); }
+  .tag { margin: var(--space-2) 0 0; font-family: var(--font-sans); font-size: 14px; color: var(--muted); }
+</style>

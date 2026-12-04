@@ -1,0 +1,6 @@
+name: "Black Hole"
+source: 2005-8-BlackHole.jpg
+id: 2005-8
+format: "height: 500px"
+describe: "Acrylic on canvas.
+    "

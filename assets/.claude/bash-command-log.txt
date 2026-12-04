@@ -1,0 +1,23 @@
+[2026-12-03 16:23:08] cd assets && echo "===paintings dir===" && ls paintings | head -70 && echo "===one painting folder===" && ls -la paintings/2009-3-Morph 2>/dev/null || ls -la paintings/$(ls paintings | head -1) && echo "===sample desc===" && find paintings -name desc.txt | head -3 | while read f; do echo "--- $f ---"; cat "$f"; echo; done - Inspect paintings dir and desc.txt format
+[2026-12-03 16:23:15] cd /Users/jeremyculler/dev/github/cullermayeno.github.io/assets
+echo "===PAINTINGS folders===" && ls -d paintings/*/ 2>/dev/null | xargs -n1 basename
+echo "===QUILTS folders===" && ls -d quilts/*/ 2>/dev/null | xargs -n1 basename
+echo "===bio.php===" && cat bio.php
+echo "===events.php===" && cat events.php
+echo "===contact.php===" && cat contact.php
+echo "===home.php===" && cat home.php - List all item folders and read static pages
+[2026-12-03 16:23:29] cd /Users/jeremyculler/dev/github/cullermayeno.github.io/assets
+for type in paintings quilts; do
+  for d in $(ls -d $type/*/); do
+    echo "=====FOLDER::$d"
+    cat "${d}desc.txt" 2>/dev/null
+    echo "----IMAGES::"
+    ls "$d" | grep -iE '\.(jpg|jpeg|png|gif)$' | grep -v thumb
+  done
+done 2>/dev/null | head -400 - Dump all desc.txt and image files per folder
+[2026-12-03 16:28:27] cd "/Users/jeremyculler/dev/github/cullermayeno.github.io/../design/Taupe Portfolio" && echo "===TREE===" && find . -type f | sort && echo "===README===" && cat README.md && echo "===manifest===" && cat manifest.json - Explore the design framework structure
+[2026-12-03 16:28:32] D="/Users/jeremyculler/dev/github/design/Taupe Portfolio"; ls -d "$D" 2>/dev/null && echo FOUND1 || true
+D2="/Users/jeremyculler/dev/design/Taupe Portfolio"; ls -d "$D2" 2>/dev/null && echo FOUND2 || true
+echo "---search---"
+find /Users/jeremyculler/dev -maxdepth 4 -type d -name "Taupe Portfolio" 2>/dev/null - Locate the Taupe Portfolio design folder
+[2026-12-03 16:28:36] cd "/Users/jeremyculler/dev/github/cullermayeno.github.io/design/Taupe Portfolio" && echo "===TREE===" && find . -type f | sort && echo "" && echo "===README===" && cat README.md - Explore design framework tree and readme

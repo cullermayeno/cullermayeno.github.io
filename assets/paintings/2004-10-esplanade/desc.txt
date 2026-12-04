@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "Esplanade"
+source: 2004-10-esplanade.jpg
+thumb: file
+id: 2004-10
+format: "height: 600px"
+describe: "Size: 36 inches x 24 inches. Materials: Acrylic on canvas"

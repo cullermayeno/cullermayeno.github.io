@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "Amara's Baby Quilt"
+source: 2005-01-amara.JPG
+thumb: 2005-01-amara-thumb.JPG
+id: Q2005-01
+format: "height: 600px"
+describe: "This pink heart bargello is made from 100% cotton fabrics."

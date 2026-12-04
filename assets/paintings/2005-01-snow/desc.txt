@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "Snow"
+source: 2005-01-snow.jpg
+thumb: file
+id: 2005-01
+format: "height: 600px"
+describe: "Materials: Acrylic on canvas"

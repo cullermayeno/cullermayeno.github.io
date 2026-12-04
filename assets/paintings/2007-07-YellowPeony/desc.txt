@@ -1,0 +1,5 @@
+name: "Yellow Peony"
+source: 2007-07-YellowPeony.jpg
+id: 2007-07
+format: "height: 500px"
+describe: "Acrylic on canvas.<p>First in series of four peonies."

@@ -1,0 +1,7 @@
+name: "Eucalyptus Tree"
+source: 2005-07-EucalyptusTree.jpg
+id: 2005-07
+format: "height: 500px"
+describe: "Acrylic on canvas.
+<p>
+ "

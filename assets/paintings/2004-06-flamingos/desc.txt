@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "flamingos"
+source: 2004-06-flamingos.jpg
+thumb: file
+id: 2004-06
+format: "height: 700px"
+describe: "Size: 24 inches x 18 inches.<p> Materials:Acrylic on Canvas"

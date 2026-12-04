@@ -1,0 +1,8 @@
+# Quilt Description File
+#
+name: "Blue Bargello"
+source: 2004-01-marc.jpg
+thumb: file
+id: Q-2004-01
+format: "height: 600px"
+describe: "This wallhanging sized bargello is made from 100% cotton fabrics."

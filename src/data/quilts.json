@@ -1,0 +1,134 @@
+[
+  {
+    "id": "2006-01-BabyGuy",
+    "title": "Baby Guy",
+    "category": "Quilts",
+    "image": "art/quilts/2006-01-BabyGuy.jpg",
+    "alt": "Baby Guy — quilt by Sara Mayeno",
+    "materials": "",
+    "dimensions": "",
+    "year": "2006",
+    "description": "Baby quilt for Guy Gibson."
+  },
+  {
+    "id": "2005-02-greenheart",
+    "title": "Green Bargello",
+    "category": "Quilts",
+    "image": "art/quilts/2005-02-greenheart.jpg",
+    "alt": "Green Bargello — quilt by Sara Mayeno",
+    "materials": "cotton fabric",
+    "dimensions": "",
+    "year": "2005",
+    "description": "A bargello style baby quilt of 100% cotton fabric"
+  },
+  {
+    "id": "2005-01-amara",
+    "title": "Amara's Baby Quilt",
+    "category": "Quilts",
+    "image": "art/quilts/2005-01-amara.jpg",
+    "alt": "Amara's Baby Quilt — quilt by Sara Mayeno",
+    "materials": "cotton fabrics",
+    "dimensions": "",
+    "year": "2005",
+    "description": "This pink heart bargello is made from 100% cotton fabrics."
+  },
+  {
+    "id": "2004-04-BlueStar",
+    "title": "Blue Star",
+    "category": "Quilts",
+    "image": "art/quilts/2004-04-BlueStar.jpg",
+    "alt": "Blue Star — quilt by Sara Mayeno",
+    "materials": "",
+    "dimensions": "",
+    "year": "2004",
+    "description": "Scrap quilt"
+  },
+  {
+    "id": "2004-03-Window",
+    "title": "Window",
+    "category": "Quilts",
+    "image": "art/quilts/2004-03-Window.jpg",
+    "alt": "Window — quilt by Sara Mayeno",
+    "materials": "",
+    "dimensions": "",
+    "year": "2004",
+    "description": "Muted pinks from a class with Angie Wolman"
+  },
+  {
+    "id": "2004-02-ethan",
+    "title": "Ethan's Baby Quilt",
+    "category": "Quilts",
+    "image": "art/quilts/2004-02-ethan.jpg",
+    "alt": "Ethan's Baby Quilt — quilt by Sara Mayeno",
+    "materials": "cotton materials",
+    "dimensions": "",
+    "year": "2004",
+    "description": "Ethan's baby quilt was made using 100% cotton materials."
+  },
+  {
+    "id": "2004-01-marc",
+    "title": "Blue Bargello",
+    "category": "Quilts",
+    "image": "art/quilts/2004-01-marc.jpg",
+    "alt": "Blue Bargello — quilt by Sara Mayeno",
+    "materials": "cotton fabrics",
+    "dimensions": "",
+    "year": "2004",
+    "description": "This wallhanging sized bargello is made from 100% cotton fabrics."
+  },
+  {
+    "id": "2003-03-CoolKaleidescope",
+    "title": "Cool Kaleidescope",
+    "category": "Quilts",
+    "image": "art/quilts/2003-03-CoolKaleidescope.jpg",
+    "alt": "Cool Kaleidescope — quilt by Sara Mayeno",
+    "materials": "",
+    "dimensions": "",
+    "year": "2003",
+    "description": "Cool"
+  },
+  {
+    "id": "2003-02-Jeremy",
+    "title": "Jeremy",
+    "category": "Quilts",
+    "image": "art/quilts/2003-02-Jeremy.jpg",
+    "alt": "Jeremy — quilt by Sara Mayeno",
+    "materials": "",
+    "dimensions": "",
+    "year": "2003",
+    "description": "Modeled after Randy\\'s quilt with Jeremy\\'s color selection."
+  },
+  {
+    "id": "2003-01-kalyn",
+    "title": "Purple Baby Blocks",
+    "category": "Quilts",
+    "image": "art/quilts/2003-01-kalyn.jpg",
+    "alt": "Purple Baby Blocks — quilt by Sara Mayeno",
+    "materials": "",
+    "dimensions": "",
+    "year": "2003",
+    "description": "This traditional baby block design has many subtle purples on each face."
+  },
+  {
+    "id": "2002-01-randy",
+    "title": "House Quilt",
+    "category": "Quilts",
+    "image": "art/quilts/2002-01-randy.jpg",
+    "alt": "House Quilt — quilt by Sara Mayeno",
+    "materials": "cotton fabric",
+    "dimensions": "",
+    "year": "2002",
+    "description": "This house quilt design was from a class taught by Angela Woolman. It is a lap sized quilt made of 100% cotton fabric."
+  },
+  {
+    "id": "2000-01-Sonomanimals",
+    "title": "Sonomanimals",
+    "category": "Quilts",
+    "image": "art/quilts/2000-01-Sonomanimals.jpg",
+    "alt": "Sonomanimals — quilt by Sara Mayeno",
+    "materials": "",
+    "dimensions": "",
+    "year": "2000",
+    "description": "Quilted fabric paintings of animals native to the Sonoma coast."
+  }
+]

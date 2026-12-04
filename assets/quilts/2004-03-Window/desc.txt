@@ -1,0 +1,5 @@
+name: "Window"
+source: 2004-03-Window.jpg
+id: 2004-03
+format: "height: 500px"
+describe: "Muted pinks from a class with Angie Wolman"

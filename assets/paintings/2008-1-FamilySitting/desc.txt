@@ -1,0 +1,6 @@
+name: "Family Sitting"
+source: 2008-01-FamilySitting.jpg
+id: 2008-1
+format: "height: 500px"
+describe: "Acrylic on canvas.
+    "

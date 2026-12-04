@@ -1,0 +1,123 @@
+/* Taupe Portfolio components — every colour, space and radius comes from tokens.css */
+
+/* Button */
+.tp-btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  padding: 12px 22px; border-radius: var(--radius-sm); border: 1px solid transparent; cursor: pointer;
+  font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: .12em;
+  text-transform: uppercase; text-decoration: none; transition: background-color .15s, border-color .15s, color .15s; }
+.tp-btn:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+.tp-btn:disabled { cursor: not-allowed; opacity: .5; }
+.tp-btn--primary { background: var(--clay); color: var(--canvas); }
+.tp-btn--primary:hover:not(:disabled) { background: var(--umber); }
+.tp-btn--secondary { background: transparent; color: var(--ink); border-color: var(--hairline); }
+.tp-btn--secondary:hover:not(:disabled) { border-color: var(--ink); }
+.tp-btn--text { background: transparent; color: var(--clay); padding-left: 0; padding-right: 0; }
+.tp-btn--text:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* NavBar */
+.tp-nav { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-8);
+  padding: var(--space-8) 0; border-bottom: 1px solid var(--hairline); background: var(--canvas); }
+.tp-nav__name { font-family: var(--font-display); font-size: 28px; line-height: 36px; font-weight: 500;
+  color: var(--ink); text-decoration: none; }
+.tp-nav__links { display: flex; gap: var(--space-8); }
+.tp-nav__link { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 500;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--ink); text-decoration: none; padding-bottom: 4px;
+  border-bottom: 1px solid transparent; }
+.tp-nav__link:hover { border-bottom-color: var(--hairline); }
+.tp-nav__link.is-active { color: var(--clay); border-bottom-color: var(--clay); }
+.tp-nav__link:focus-visible { outline: 2px solid var(--clay); outline-offset: 4px; }
+
+/* FilterChips */
+.tp-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.tp-chip { display: inline-flex; align-items: center; gap: var(--space-2); padding: 8px 16px;
+  border-radius: var(--radius-full); border: 1px solid var(--hairline); background: transparent; color: var(--ink);
+  cursor: pointer; font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 500;
+  letter-spacing: .12em; text-transform: uppercase; }
+.tp-chip:hover { border-color: var(--taupe); }
+.tp-chip.is-selected { background: var(--taupe); border-color: var(--taupe); color: var(--ink); }
+.tp-chip:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+.tp-chip__count { color: var(--muted); letter-spacing: 0; }
+.tp-chip.is-selected .tp-chip__count { color: var(--ink); }
+
+/* ArtworkCard */
+.tp-card { display: block; color: inherit; text-decoration: none; cursor: pointer; }
+.tp-card__mat { background: var(--surface); padding: var(--space-4); display: flex; align-items: center;
+  justify-content: center; border-radius: var(--radius-none); box-sizing: border-box; transition: background-color .2s; }
+.tp-card:hover .tp-card__mat { background: var(--hairline); }
+.tp-card:focus-visible { outline: 2px solid var(--clay); outline-offset: 4px; }
+.tp-card__img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: var(--radius-none); display: block; }
+.tp-card__empty { font-family: var(--font-sans); font-size: 14px; color: var(--muted); }
+.tp-card__body { padding-top: var(--space-2); }
+.tp-card__eyebrow { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 500;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.tp-card__title { margin: 0; font-family: var(--font-display); font-style: italic; font-weight: 500;
+  font-size: 22px; line-height: 28px; color: var(--ink); }
+.tp-card__meta { margin: 2px 0 0; font-family: var(--font-sans); font-size: 14px; line-height: 20px; color: var(--muted); }
+.tp-status { margin: 4px 0 0; font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 500;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.tp-status--available { color: var(--clay); }
+
+/* ArtworkCard — full-art variant: image only; details appear on hover/focus where hover exists */
+.tp-card--full { position: relative; overflow: hidden; }
+.tp-card--full > .tp-card__img { width: 100%; max-height: none; height: auto; }
+.tp-card__overlay { display: flex; flex-direction: column; justify-content: flex-end; }
+.tp-card--full .tp-card__overlay { padding-top: var(--space-2); }
+.tp-card__fade { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .tp-card--full .tp-card__overlay { position: absolute; inset: 0; opacity: 0; z-index: 1;
+    transition: opacity .2s ease; padding: 0; }
+  /* The caption panel is solid umber behind ALL of its text, however many lines it wraps to;
+     only the band above it fades to clear, so most of the work stays visible. */
+  .tp-card--full .tp-card__caption { background: var(--umber); padding: 0 var(--space-4) var(--space-4); }
+  .tp-card--full .tp-card__fade { display: block; flex: 0 0 auto; height: min(45%, 176px); margin-bottom: -1px; background: var(--umber);
+    /* eased (smoothstep) fade — many stops so there is no visible band where it starts or ends */
+    --tp-fade: linear-gradient(to top,
+      rgba(0,0,0,1) 0%, rgba(0,0,0,.972) 10%, rgba(0,0,0,.896) 20%, rgba(0,0,0,.784) 30%,
+      rgba(0,0,0,.648) 40%, rgba(0,0,0,.5) 50%, rgba(0,0,0,.352) 60%, rgba(0,0,0,.216) 70%,
+      rgba(0,0,0,.104) 80%, rgba(0,0,0,.028) 90%, rgba(0,0,0,0) 100%);
+    -webkit-mask-image: var(--tp-fade); mask-image: var(--tp-fade); }
+  .tp-card--full:hover .tp-card__overlay,
+  .tp-card--full:focus-visible .tp-card__overlay,
+  .tp-card--full:focus-within .tp-card__overlay { opacity: 1; }
+  .tp-card--full .tp-card__title { color: var(--canvas); }
+  .tp-card--full .tp-card__eyebrow,
+  .tp-card--full .tp-card__meta,
+  .tp-card--full .tp-status { color: var(--surface); }
+  .tp-card--full .tp-status--available { color: var(--canvas); text-decoration: underline; text-underline-offset: 3px; }
+}
+@media (prefers-reduced-motion: reduce) { .tp-card--full .tp-card__overlay { transition: none; } }
+
+/* ArtworkGrid */
+.tp-grid--full { display: block; column-gap: var(--space-4); }
+.tp-grid--full > .tp-card { break-inside: avoid; margin-bottom: var(--space-4); }
+.tp-grid-wrap { display: flex; flex-direction: column; gap: var(--space-8); }
+.tp-grid { display: grid; gap: var(--space-8) var(--space-4); align-items: start; }
+.tp-grid__empty { font-family: var(--font-sans); font-size: 17px; line-height: 28px; color: var(--muted); margin: 0; }
+
+/* ArtworkDetail */
+.tp-detail { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--space-16); align-items: start; }
+.tp-detail__stage { background: var(--surface); padding: var(--space-8); display: flex; justify-content: center; }
+.tp-detail__stage img { max-width: 100%; max-height: 640px; object-fit: contain; display: block; }
+.tp-detail__thumbs { display: flex; gap: var(--space-4); margin-top: var(--space-4); }
+.tp-thumb { display: flex; flex-direction: column; gap: 4px; padding: 0; border: 0; background: none; cursor: pointer; width: 88px; text-align: left; }
+.tp-thumb img { width: 88px; height: 88px; object-fit: cover; display: block; outline: 1px solid var(--hairline); outline-offset: -1px; }
+.tp-thumb.is-active img { outline: 2px solid var(--clay); outline-offset: 2px; }
+.tp-thumb:focus-visible img { outline: 2px solid var(--clay); outline-offset: 2px; }
+.tp-thumb__label { font-family: var(--font-sans); font-size: 12px; line-height: 16px; color: var(--muted); }
+.tp-thumb.is-active .tp-thumb__label { color: var(--ink); }
+.tp-detail__title { margin: 0 0 var(--space-8); font-family: var(--font-display); font-style: italic; font-weight: 500;
+  font-size: 44px; line-height: 52px; color: var(--ink); }
+.tp-detail__facts { display: grid; grid-template-columns: max-content 1fr; gap: var(--space-2) var(--space-8);
+  margin: 0; padding: var(--space-4) 0; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+.tp-detail__facts dt { font-family: var(--font-sans); font-size: 12px; line-height: 20px; font-weight: 500;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.tp-detail__facts dd { margin: 0; font-family: var(--font-sans); font-size: 14px; line-height: 20px; color: var(--ink); }
+.tp-detail__desc { font-family: var(--font-sans); font-size: 17px; line-height: 28px; color: var(--ink);
+  max-width: 34em; margin: var(--space-8) 0; }
+
+@media (max-width: 720px) {
+  .tp-detail { grid-template-columns: 1fr; gap: var(--space-8); }
+  .tp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .tp-grid--full { column-count: 2 !important; }
+  .tp-nav { flex-direction: column; gap: var(--space-4); }
+}

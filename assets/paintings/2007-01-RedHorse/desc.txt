@@ -1,0 +1,5 @@
+name: "Red Horse"
+source: 2007-05-RedHorse.jpg
+id: 2007-05
+format: "height: 500px"
+describe: "Acrylic on canvas."

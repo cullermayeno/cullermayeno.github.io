@@ -1,0 +1,5 @@
+name: "All that jazz"
+source: 2009-2-Allthatjazz.jpg
+id: 2009-2
+format: "height: 500px"
+describe: "Acrylic, Paper and Lace on Canvas"

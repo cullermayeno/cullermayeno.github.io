@@ -1,0 +1,8 @@
+# Quilt Description File
+#
+name: "Green Bargello"
+source: 2005-02-greenheart.jpg
+thumb: file
+id: Q-2005-02
+format: "height: 600px"
+describe: "A bargello style baby quilt of 100% cotton fabric"

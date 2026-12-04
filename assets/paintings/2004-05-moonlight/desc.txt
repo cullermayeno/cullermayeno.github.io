@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "Moonlight"
+source: 2004-05-moonlight.jpg
+thumb: file
+id: 2004-05
+format: "height: 700px"
+describe: "Acrylic on canvas"

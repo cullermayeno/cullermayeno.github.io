@@ -1,0 +1,5 @@
+name: "UCB art"
+source: 2007-14c-UCBart.jpg
+id: 2007-14c
+format: "height: 500px"
+describe: "Acrylic on canvas."

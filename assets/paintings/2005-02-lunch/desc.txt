@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "lunch"
+source: 2005-02-lunch.jpg
+thumb: file
+id: 2005-02
+format: "height: 700px"
+describe: "Size: 40 inches x 30 inches.<p> Materials: Acrylic on canvas"

@@ -1,0 +1,2 @@
+[2026-12-03 16:28:40] cd "/Users/jeremyculler/dev/github/cullermayeno.github.io/design/Taupe Portfolio" && echo "===tokens.css===" && cat tokens.css && echo "" && echo "===tokens.json===" && cat tokens.json - Read design tokens
+[2026-12-03 16:28:44] cd "/Users/jeremyculler/dev/github/cullermayeno.github.io/design/Taupe Portfolio/api/components" && for f in NavBar FilterChips ArtworkCard ArtworkGrid ArtworkDetail Button; do echo "========== $f.md =========="; cat "$f.md"; echo; done - Read component API specs

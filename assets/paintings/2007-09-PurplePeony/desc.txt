@@ -1,0 +1,5 @@
+name: "Purple Peony"
+source: 2007-09-PurplePeony.jpg
+id: 2007-09
+format: "height: 500px"
+describe: "Acrylic on canvas.<p>Third in series of four peonies."

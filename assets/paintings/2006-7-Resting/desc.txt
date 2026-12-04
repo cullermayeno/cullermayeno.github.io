@@ -1,0 +1,6 @@
+name: "Resting"
+source: 2006-7-Resting.jpg
+id: 2006-7
+format: "height: 500px"
+describe: "Acrylic on canvas.
+    "

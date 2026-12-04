@@ -1,0 +1,5 @@
+name: "Irises on Yellow"
+source: 2007-03-IrisesonYellow.jpg
+id: 2007-03
+format: "height: 500px"
+describe: "Acrylic on canvas with inlaid fabric"

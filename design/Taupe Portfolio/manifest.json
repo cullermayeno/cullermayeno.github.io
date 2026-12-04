@@ -1,0 +1,62 @@
+{
+  "manifestVersion": 3,
+  "name": "Taupe Portfolio",
+  "namespace": "TaupePortfolio",
+  "files": [
+    "components/ArtworkCard/README.md",
+    "components/ArtworkDetail/README.md",
+    "components/ArtworkGrid/README.md",
+    "components/Button/README.md",
+    "components/FilterChips/README.md",
+    "components/NavBar/README.md",
+    "components/bundle.css",
+    "components/bundle.js",
+    "components/index.d.ts",
+    "tokens.css"
+  ],
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18",
+      "global": "React"
+    },
+    {
+      "name": "react-dom",
+      "version": "18",
+      "global": "ReactDOM"
+    }
+  ],
+  "components": [
+    {
+      "name": "Button",
+      "group": "Actions",
+      "summary": "Text actions in uppercase label type: one clay primary per view, hairline secondary for alternatives, and text for inline links like \"Read statement →\"."
+    },
+    {
+      "name": "NavBar",
+      "group": "Navigation",
+      "summary": "The site header: the artist's name in the display serif at left, short uppercase links at right, closed by a hairline rule."
+    },
+    {
+      "name": "FilterChips",
+      "group": "Navigation",
+      "summary": "Pill-shaped toggles for filtering the portfolio by medium — by default All · Quilts · Paintings · Other."
+    },
+    {
+      "name": "ArtworkCard",
+      "group": "Artwork",
+      "summary": "A single work in a grid: the whole image contained on a surface mat, then category eyebrow, italic title, a caption line (materials · size · year) and status."
+    },
+    {
+      "name": "ArtworkGrid",
+      "group": "Artwork",
+      "summary": "The portfolio index: FilterChips above a 3-column grid of ArtworkCards (2 columns under 720px), filtered by category."
+    },
+    {
+      "name": "ArtworkDetail",
+      "group": "Artwork",
+      "summary": "The single-work page: the full image large on a surface stage with a strip of close-up views, beside the title, a facts table (Medium, Size, Year, Status), a d…"
+    }
+  ],
+  "assetGroups": []
+}

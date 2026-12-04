@@ -1,0 +1,8 @@
+# Quilt Description File
+#
+name: "Ethan's Baby Quilt"
+source: 2004-02-ethan.jpg
+thumb: file
+id: Q-2004-02
+format: "height: 600px"
+describe: "Ethan's baby quilt was made using 100% cotton materials."

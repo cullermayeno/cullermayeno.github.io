@@ -1,0 +1,5 @@
+name: "Cool Kaleidescope"
+source: 2003-03-CoolKaleidescope.jpg
+id: 2003-03
+format: "height: 500px"
+describe: "Cool"

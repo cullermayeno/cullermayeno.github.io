@@ -1,0 +1,6 @@
+name: "Green Vase"
+source: 2008-4-GreenVase.jpg
+id: 2008-4
+format: "height: 500px"
+describe: "Acrylic on Canvas
+    "

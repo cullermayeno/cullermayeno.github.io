@@ -1,0 +1,5 @@
+name: "Pink Peony"
+source: 2007-08-PinkPeony.jpg
+id: 2007-08
+format: "height: 500px"
+describe: "Acrylic on canvas.<p>Second in series of four peonies."

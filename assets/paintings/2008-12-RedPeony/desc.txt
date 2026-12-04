@@ -1,0 +1,6 @@
+name: "Red Peony"
+source: 2008-12-RedPeony.jpg
+id: 2008-12
+format: "height: 500px"
+describe: "Acrylic on canvas.
+    "

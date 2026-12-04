@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "Jeremy"
+source: 2004-04-jeremy.jpg
+thumb: file
+id: 2004-04
+format: "height: 600px"
+describe: "Acrylic on Canvas"

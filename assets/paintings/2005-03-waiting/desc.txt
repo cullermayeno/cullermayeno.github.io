@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "Waiting"
+source: 2005-03-waiting.jpg
+id: 2005-03
+format: "height: 700px"
+describe: "Size: 40" x 30".<p> Materials: Acrylic on canvas."
+

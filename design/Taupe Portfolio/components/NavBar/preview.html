@@ -1,0 +1,21 @@
+<!-- @dsCard group="Navigation" height=130 -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<div id="root" style="padding:0 32px;background:var(--canvas);"></div>
+<script>
+const h = React.createElement;
+const T = TaupePortfolio;
+
+const A = TaupePortfolio.sampleArt;
+const works = [
+  {id:'q1', title:'Harvest Grid', category:'Quilts', image:A('quilt',3), materials:'Hand-pieced cotton, hand-quilted', dimensions:'72 × 72 in', year:2025, status:'available'},
+  {id:'p1', title:'Linen Study No. 4', category:'Paintings', image:A('painting',7), materials:'Oil on linen', dimensions:'120 × 90 cm', year:2024, status:'sold'},
+  {id:'o1', title:'Thread Drawing I', category:'Other', image:A('other',5), materials:'Embroidery thread on paper', dimensions:'30 × 21 cm', year:2023, status:'private'},
+  {id:'q2', title:'Kitchen Floor', category:'Quilts', image:A('quilt',11), materials:'Reclaimed cotton and linen', dimensions:'60 × 60 in', year:2023, status:'on-view'},
+  {id:'p2', title:'Afternoon, Ochre', category:'Paintings', image:A('painting',19), materials:'Acrylic on panel', dimensions:'40 × 50 cm', year:2025, status:'available'},
+  {id:'q3', title:'Two Rivers', category:'Quilts', image:A('quilt',23), materials:'Hand-dyed cotton, machine-quilted', dimensions:'84 × 90 in', year:2026, status:'available'}
+];
+
+
+ReactDOM.createRoot(document.getElementById('root')).render(h(T.NavBar, {artistName:'Margaret Ellis', active:'Work'}));
+
+</script>

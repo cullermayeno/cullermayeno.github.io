@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "Quad"
+source: 2003-01-quad.jpg
+thumb: file
+id: 2003-01
+format: "height: 600px"
+describe: "Acrylic on canvas"

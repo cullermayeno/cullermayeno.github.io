@@ -1,0 +1,5 @@
+name: "Red Shoes"
+source: 2007-06-RedShoes.jpg
+id: 2007-06
+format: "height: 500px"
+describe: "Acrylic on canvas.<p>Third in series of three pairs of shoes."

@@ -1,0 +1,7 @@
+name: "Red Abstract"
+source: 2007-12-RedAbstract.jpg
+id: 2007-12
+format: "height: 500px"
+describe: "Acrylic on canvas.
+<p>
+ "

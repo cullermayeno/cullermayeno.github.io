@@ -1,0 +1,7 @@
+name: "Red Beach"
+source: 2005-06-RedBeach.jpg
+id: 2005-06
+format: "height: 500px"
+describe: "Acrylic on canvas.
+<p>
+ "

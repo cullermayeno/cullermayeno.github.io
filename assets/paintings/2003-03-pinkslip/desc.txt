@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "Pink Slip"
+source: 2003-03-pinkslip.jpg
+thumb: file
+id: 2003-03
+format: "height: 650px"
+describe: "Size: 24 inches x 24 inches.<p> Materials: Acrylic on Canvas."

@@ -1,0 +1,7 @@
+name: "Work Boots"
+source: 2007-06-WorkBoots.jpg
+id: 2007-06
+format: "height: 500px"
+describe: "Acrylic on canvas.
+<p>
+First in series of three pairs of shoes. "

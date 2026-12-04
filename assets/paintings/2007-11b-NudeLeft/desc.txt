@@ -1,0 +1,7 @@
+name: "Nude Left"
+source: 2007-11b-NudeLeft.jpg
+id: 2007-11b
+format: "height: 500px"
+describe: "Acrylic on canvas.
+<p>
+ "

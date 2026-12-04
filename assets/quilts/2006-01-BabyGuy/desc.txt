@@ -1,0 +1,5 @@
+name: "Baby Guy"
+source: 2006-01-BabyGuy.jpg
+id: 2006-01
+format: "height: 500px"
+describe: "Baby quilt for Guy Gibson."

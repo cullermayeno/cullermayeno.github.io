@@ -1,0 +1,5 @@
+name: "Morph"
+source: 2009-3-Morph.jpg
+id: 2009-3
+format: "height: 500px"
+describe: "Acrylic on Four Canvases"

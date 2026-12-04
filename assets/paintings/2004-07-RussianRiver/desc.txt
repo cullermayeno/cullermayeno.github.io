@@ -1,0 +1,8 @@
+# Painting Description File
+#
+name: "Russian River"
+source: 2004-07-RussianRiver.jpg
+thumb: file
+id: 2004-07
+format: "height: 700px"
+describe: "Size: 18 inches x 24 inches.<p> Materials: Acrylic on Canvas."
