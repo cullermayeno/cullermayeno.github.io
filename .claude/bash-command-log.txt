@@ -130,3 +130,50 @@ ls -la public/art/other - Create public/art/other with gitkeep
 npm run build 2>&1 | tail -5
 rm -f other.png && rm -rf .playwright-mcp
 echo "=== cleanup done ===" - Final build and cleanup
+[2026-12-03 17:14:18] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+SRC="/Users/jeremyculler/Downloads/creastG1.jpeg"
+echo "=== source ==="; sips -g pixelWidth -g pixelHeight -g format "$SRC" 2>/dev/null | cat
+echo "=== tools ==="; which sips magick convert 2>/dev/null | cat - Inspect source image and tools
+[2026-12-03 17:14:29] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+SRC="/Users/jeremyculler/Downloads/creastG1.jpeg"
+mk() { sips -s format png -z "$1" "$1" "$SRC" --out "public/$2" >/dev/null 2>&1 && echo "wrote public/$2 ($1x$1)"; }
+mk 16  favicon-16.png
+mk 32  favicon-32.png
+mk 48  favicon-48.png
+mk 180 apple-touch-icon.png
+mk 512 favicon-512.png
+echo "---"; ls -la public/*.png public/favicon* 2>/dev/null | cat - Generate resized PNG favicons with sips
+[2026-12-03 17:14:46] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+rm -f public/favicon.svg public/favicon-512.png
+echo "public icons now:"; ls public/favicon-* public/apple-touch-icon.png 2>/dev/null | cat - Remove old SVG favicon and unused 512
+[2026-12-03 17:15:04] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+echo "=== dev server serves the icon? ==="
+curl -s -o /dev/null -w "favicon-32.png -> HTTP %{http_code}, %{size_download} bytes
+" http://localhost:5173/favicon-32.png
+echo "=== build + confirm icons copied to dist ==="
+npm run build 2>&1 | tail -3
+ls dist/favicon-*.png dist/apple-touch-icon.png 2>/dev/null | cat - Verify icon served and in build output
+[2026-12-03 17:15:09] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+npx vitest run 2>&1 | tail -4
+rm -rf .playwright-mcp - Run tests and clean up artifacts
+[2026-12-03 17:16:00] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+echo "=== git log ==="; git log --oneline -8 | cat
+echo "=== git status (short) ==="; git status -s | grep -vE 'public/art/|src/data/(paintings|quilts)|assets/' | head -30
+echo "=== what does the DEPLOYED index.html reference? ==="
+curl -s https://cullermayeno.github.io/ | grep -iE 'main.jsx|src=|favicon|assets/index' | head - Check git state and deployed HTML
+[2026-12-03 17:16:17] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+echo "=== Pages config (build_type: 'legacy'=branch, 'workflow'=Actions) ==="
+gh api repos/cullermayeno/cullermayeno.github.io/pages 2>&1 | python3 -c "import sys,json; d=json.load(sys.stdin); print('build_type:',d.get('build_type')); print('source:',d.get('source')); print('html_url:',d.get('html_url'))" 2>/dev/null || gh api repos/cullermayeno/cullermayeno.github.io/pages 2>&1 | head -20
+echo "=== recent workflow runs ==="
+gh run list --limit 5 2>&1 | head -10 - Check Pages build type and workflow runs
+[2026-12-03 17:16:45] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+echo "=== is deploy.yml committed? ==="; git ls-files .github/ | cat
+echo "=== my workflow runs (all) ==="; gh run list --workflow=deploy.yml --limit 5 2>&1 | head
+echo "=== all workflows ==="; gh workflow list 2>&1 | head - Check if deploy workflow is committed and ran
+[2026-12-03 17:17:37] cd /Users/jeremyculler/dev/github/cullermayeno.github.io
+echo "=== switch Pages to GitHub Actions build ==="
+gh api --method PUT repos/cullermayeno/cullermayeno.github.io/pages -f build_type=workflow 2>&1 | head -5
+echo "exit: $?"
+echo "=== verify ==="
+gh api repos/cullermayeno/cullermayeno.github.io/pages 2>&1 | python3 -c "import sys,json;d=json.load(sys.stdin);print('build_type:',d.get('build_type'))" 2>/dev/null - Switch Pages to GitHub Actions build type
+[2026-12-03 17:18:07] gh auth status 2>&1 | head -12 - Check gh auth scopes
